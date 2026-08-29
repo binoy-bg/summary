@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Summary Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+        <div class="creator">
+          Created by: <strong>Binoy M G</strong>
+        </div>
+
+        <h1>Summary Generator</h1>
+
+        <p>
+            Paste Cosmetic, OBA 1 and OBA 2 raw data
+            and generate the complete summary.
+        </p>
+
+    </header>
+
+
+
+    <!-- ================= INPUT BOXES ================= -->
+
+    <div class="input-grid">
+
+
+        <!-- ================= COSMETIC ================= -->
+
+        <div class="input-card">
+
+            <h2>Cosmetic</h2>
+
+            <textarea
+                id="cosmetic"
+                placeholder="Paste Cosmetic raw data here..."></textarea>
+
+        </div>
+
+
+
+        <!-- ================= OBA 1 ================= -->
+
+        <div class="input-card">
+
+            <h2>OBA 1</h2>
+
+            <textarea
+                id="oba1"
+                placeholder="Paste OBA 1 raw data here..."></textarea>
+
+        </div>
+
+
+
+        <!-- ================= OBA 2 ================= -->
+
+        <div class="input-card">
+
+            <h2>OBA 2</h2>
+
+            <textarea
+                id="oba2"
+                placeholder="Paste OBA 2 raw data here..."></textarea>
+
+        </div>
+
+
+    </div>
+
+
+
+    <!-- ================= BUTTONS ================= -->
+
+    <div class="buttons">
+
+        <button
+            id="generateButton"
+            class="generate">
+
+            Generate Summary
+
+        </button>
+
+
+        <button
+            id="copyButton"
+            class="copy">
+
+            Copy for Excel
+
+        </button>
+
+
+        <button
+            id="clearButton"
+            class="clear">
+
+            Clear
+
+        </button>
+
+    </div>
+
+
+
+    <!-- ================= STATUS ================= -->
+
+    <div
+        id="status"
+        class="status">
+    </div>
+
+
+
+    <!-- ================= SUMMARY ================= -->
+
+    <div class="result-card">
+
+
+        <div
+            id="result"
+            class="result">
+
+            <div class="empty">
+
+                Generated summary will appear here.
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ================= FAIL QUANTITY ================= -->
+
+        <div
+            id="qtyTable"
+            class="table-container">
+        </div>
+
+
+    </div>
+
+
+</div>
+
+
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>

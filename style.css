@@ -1,0 +1,502 @@
+/* =========================================================
+   RESET
+========================================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   BODY
+========================================================= */
+
+body {
+
+    margin: 0;
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    background: #f3f6fa;
+
+    color: #172033;
+
+}
+
+
+/* =========================================================
+   CONTAINER
+========================================================= */
+
+.container {
+
+    max-width: 1250px;
+
+    margin: auto;
+
+    padding: 25px;
+
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+header {
+
+    text-align: center;
+
+    margin-bottom: 25px;
+
+}
+
+header {
+    position: relative;
+}
+
+.creator {
+    text-align: right;
+    font-size: 15px;
+    color: #475569;
+    margin-bottom: 10px;
+}
+
+.creator strong {
+    color: #475569;
+    font-weight: 700;
+}
+
+
+header h1 {
+
+    margin: 0 0 8px;
+
+    font-size: 30px;
+
+    color: #173b68;
+
+}
+
+
+header p {
+
+    margin: 0;
+
+    color: #64748b;
+
+    font-size: 15px;
+
+}
+
+
+/* =========================================================
+   INPUT GRID
+========================================================= */
+
+.input-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 18px;
+
+}
+
+
+/* =========================================================
+   INPUT CARD
+========================================================= */
+
+.input-card {
+
+    background: white;
+
+    padding: 18px;
+
+    border-radius: 14px;
+
+    box-shadow:
+        0 4px 16px
+        rgba(0,0,0,0.08);
+
+}
+
+
+.input-card h2 {
+
+    margin: 0 0 12px;
+
+    color: #173b68;
+
+    font-size: 21px;
+
+}
+
+
+/* =========================================================
+   TEXTAREA
+========================================================= */
+
+textarea {
+
+    display: block;
+
+    width: 100%;
+
+    height: 270px;
+
+    resize: vertical;
+
+    padding: 12px;
+
+    border: 1px solid #cbd5e1;
+
+    border-radius: 10px;
+
+    outline: none;
+
+    background: #ffffff;
+
+    font-family:
+        Consolas,
+        "Courier New",
+        monospace;
+
+    font-size: 14px;
+
+    line-height: 1.5;
+
+}
+
+
+textarea:focus {
+
+    border-color: #2563eb;
+
+    box-shadow:
+        0 0 0 3px
+        rgba(37,99,235,0.12);
+
+}
+
+
+/* =========================================================
+   BUTTONS
+========================================================= */
+
+.buttons {
+
+    text-align: center;
+
+    margin: 25px 0;
+
+}
+
+
+button {
+
+    border: none;
+
+    border-radius: 9px;
+
+    padding: 12px 23px;
+
+    margin: 5px;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+
+}
+
+
+button:hover {
+
+    opacity: 0.88;
+
+    transform: translateY(-1px);
+
+}
+
+
+.generate {
+
+    background: #1769e0;
+
+    color: white;
+
+}
+
+
+.copy {
+
+    background: #15803d;
+
+    color: white;
+
+}
+
+
+.clear {
+
+    background: #64748b;
+
+    color: white;
+
+}
+
+
+/* =========================================================
+   STATUS
+========================================================= */
+
+.status {
+
+    min-height: 24px;
+
+    text-align: center;
+
+    color: #475569;
+
+    margin-bottom: 10px;
+
+    font-weight: 500;
+
+}
+
+
+/* =========================================================
+   RESULT CARD
+========================================================= */
+
+.result-card {
+
+    background: white;
+
+    padding: 20px;
+
+    border-radius: 14px;
+
+    box-shadow:
+        0 4px 16px
+        rgba(0,0,0,0.08);
+
+}
+
+
+/* =========================================================
+   RESULT
+========================================================= */
+
+.result {
+
+    border: 1px solid #dbe3ee;
+
+    border-radius: 10px;
+
+    padding: 20px;
+
+    min-height: 250px;
+
+    overflow-x: auto;
+
+    background: white;
+
+}
+
+
+/* =========================================================
+   CATEGORY
+========================================================= */
+
+.category {
+
+    font-size: 21px;
+
+    font-weight: bold;
+
+    color: #173b68;
+
+    border-bottom:
+        2px solid #dbe3ee;
+
+    padding-bottom: 8px;
+
+    margin-top: 10px;
+
+    margin-bottom: 16px;
+
+}
+
+
+/* =========================================================
+   FLOOR
+========================================================= */
+
+.floor {
+
+    font-size: 17px;
+
+    font-weight: bold;
+
+    margin-top: 18px;
+
+    margin-bottom: 5px;
+
+}
+
+
+/* =========================================================
+   SHIFT
+========================================================= */
+
+.shift {
+
+    font-weight: bold;
+
+    margin-top: 9px;
+
+    margin-bottom: 4px;
+
+}
+
+
+/* =========================================================
+   REMARK
+========================================================= */
+
+.remark {
+
+    margin: 3px 0;
+
+    white-space: nowrap;
+
+}
+
+
+/* =========================================================
+   COUNT
+========================================================= */
+
+.count {
+
+    font-weight: bold;
+
+}
+
+
+/* =========================================================
+   PROBLEM DESCRIPTION
+
+   THIS IS BLUE
+========================================================= */
+
+.problem {
+
+    color: #0000ff;
+
+}
+
+
+/* =========================================================
+   EMPTY
+========================================================= */
+
+.empty {
+
+    color: #94a3b8;
+
+}
+
+
+/* =========================================================
+   FAIL QUANTITY TABLE
+========================================================= */
+
+.table-container {
+
+    margin-top: 25px;
+
+    overflow-x: auto;
+
+}
+
+
+table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    background: white;
+
+}
+
+
+th,
+td {
+
+    border: 1px solid #dbe3ee;
+
+    padding: 9px;
+
+    text-align: center;
+
+}
+
+
+th {
+
+    background: #edf3fb;
+
+    font-weight: bold;
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 850px) {
+
+    .input-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .container {
+
+        padding: 15px;
+
+    }
+
+
+    textarea {
+
+        height: 220px;
+
+    }
+
+
+    header h1 {
+
+        font-size: 25px;
+
+    }
+
+    
+
+}
